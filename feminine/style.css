@@ -1,0 +1,362 @@
+
+
+
+	}
+	
+#content .postindex ul.post-data li.comments a {
+	padding: 0 0 0 0px;
+	}
+	
+#content .postindex ul.post-data li.posted {
+	font: 11px Verdana, Arial, Helvetica, sans-serif;
+	margin: 0 0 0 0;
+	}
+	
+#content .postindex ul.post-data li.posted a {
+	padding: 0 0 0 0px;
+	}
+	
+#content .postindex ul.post-data li.comments a:hover, #content .post ul.post-data li.posted a:hover {
+	background-position: 0 -38px;
+	}
+
+.spacer {   padding: 0px;
+            text-align: right;
+            clear: both;
+            text-transform: lowercase;
+            }
+
+#content-pages {
+           float: left;
+           width: 600px;
+           padding: 0px 0px 10px 0px;
+           margin: 10px 0px 10px 15px;
+           text-align: justify;
+           background: #fef3d4;
+           }
+	
+.125ads {	
+	float: left;
+	padding: 8px 15px 15px 0px;
+	margin-bottom: 10px;
+        margin-right:auto;
+        margin-left:auto;
+        text-align:center;
+}
+
+
+#header {
+          font-size: 18px;
+          font-weight: bold;
+/* Developed by Anunzio International */
+	  text-decoration:none;
+          font-family: Verdana;
+          margin: 0 auto;
+          height: 300px;
+          width: 900px;
+          padding: 0;
+          background: url("images/header.jpg");
+          }
+
+.header-title {
+	font-family: Verdana;
+	color:#333333;
+	font-size: 1.3em;
+        font-weight:bold;
+	padding:98px 0 0 100px;
+	text-align:left;
+	}
+.header-title a{
+	color:#333333;
+	text-decoration:none;
+	border-bottom:none;
+	}
+.header-title a:hover{
+	color:#333333;
+	text-decoration:none;
+	border-bottom:none;
+	}
+
+
+.header-description {
+        font-family: Verdana;
+	color:#333333;
+	font-size:11px;
+	padding:3px 0 0 101px;
+	text-align:left;
+        font-weight:normal;
+	}
+
+#ads {
+     text-align: center;
+     margin-bottom: 8px;
+          }
+
+#ads h1 {	
+	color: #fefefe;
+	font: bold 16px Arial, Helvetica, sans-serif;
+	margin: 0 0 8px 43px;
+        padding: 0px 0px 4px 0px;
+	border-bottom: 1px dotted #fba704;
+	width: 543px;
+/* Developed by Anunzio International */
+}
+
+#ads img { 
+      padding: 3px;
+      border: #9bd51e 1px solid;
+      background: #9bd51e;
+      margin-bottom: 5px;
+      }
+
+#ads a:link img  { 
+      padding: 3px;
+      border: #9bd51e 1px solid;
+      background: #9bd51e;
+      margin-bottom: 5px;
+      }
+
+#ads a:hover img  { 
+      padding: 3px;
+      border: #ffd10c 1px solid;
+      background: #ffd10c;
+      margin-bottom: 5px;
+      }
+
+#banner {
+     text-align: center;
+     margin-bottom: 8px;
+     margin-top: 18px;
+          }
+
+#banner h1 {	
+	color: #282828;
+	font: bold 16px Arial, Helvetica, sans-serif;
+	margin: 0 0 8px 29px;
+        padding: 0px 0px 4px 0px;
+	border-bottom: 1px dotted #282828;
+	width: 543px;
+}
+
+#banner img { 
+      padding: 3px;
+      border: #9bd51e 1px solid;
+      background: #9bd51e;
+      margin-bottom: 5px;
+      }
+
+#banner a:link img  { 
+      padding: 3px;
+      border: #9bd51e 1px solid;
+      background: #9bd51e;
+      margin-bottom: 5px;
+/* Developed by Anunzio International */
+      }
+
+#banner a:hover img  { 
+      padding: 3px;
+      border: #ffd10c 1px solid;
+      background: #ffd10c;
+      margin-bottom: 5px;
+      }
+
+
+/* The credits at the bottom of the site */
+#footer {
+          color: #333333;
+          background: url("images/footer.jpg") no-repeat;
+          font-size: 11px;
+          width: 900px;
+          height: 38px;
+          text-align: center;
+          margin-left: auto;
+          margin-right: auto;
+          clear: both;
+          }
+
+
+#footer p {
+                          color: #333333;
+                          text-decoration:none;
+                          padding-top: 13px;
+                          }
+
+
+#footer a, 
+#footer a:visited {
+                          color: #333333;
+                          text-decoration:none;
+                          font-weight:bold;
+                          }
+
+
+#footer a:hover,
+#footer a:visited:hover {
+                          color: #333333;
+                          text-decoration:underline;
+                          font-weight:bold;
+                          }
+
+/* frame */	
+#frame {
+	min-height:300px;
+	font-size:11px;
+/* Developed by Anunzio International */
+	color:#eeeeee;
+	padding:0 0px 0 8px;
+        background: #221915 url(images/frame-bg.jpg) repeat-x top;
+        margin-bottom: 10px; 
+	}
+	
+#framebar {
+	padding:0px 10px 0 0px;
+	color:#eeeeee;
+	}
+	
+#frame li, #frame ul {
+	list-style-type:none;
+	}
+	
+#frame ul li {
+	display:block;
+	float:left;
+	width:263px;
+        padding-left: 23px;
+	}
+	
+#frame h2 {
+	color:#fba704;
+	font-size:13px;
+        padding: 0px 0px 4px 23px;
+        margin-bottom: 2px;
+        margin-top: 10px;
+	border-bottom: 1px dotted #eeeeee;
+	background:url(images/frame-h2.gif) top left no-repeat;
+	}
+
+#frame ul li ul li {	
+	display:block;
+	float:none;
+	width:auto;
+	}
+	
+#frame ul li ul.children li a {
+	margin-left:0px;
+	background:none;
+	}
+	
+#frame a {
+	color:#e8e8e8;
+	text-decoration:none;
+	font-weight:bold;
+	padding-left:16px;	
+	margin-left:-16px;
+        line-height: 18px;
+/* Developed by Anunzio International */
+	background:url(images/frame-icon.gif) top left no-repeat;
+	}
+	
+#frame a:hover {
+	text-decoration:underline;
+        color: #fdeab2;
+	}
+	
+#frame img {
+	padding:0;
+	border:none;
+	}
+/* frame */
+
+/* 
+   * Right sidebar 
+   */
+#sidebar {
+             float: right;
+             padding: 0px 15px 10px 0px;
+             width: 255px;
+             font-size: 11px;
+}
+
+#video {              
+             background: #fef3d4;
+             width: 239px;
+             font-size: 11px;
+             margin: 8px 8px 8px 8px;
+             }
+
+.menu-right {              
+             background: #fef3d4;
+             width: 255px;
+             font-size: 11px;
+             padding-bottom: 20px;
+             }
+
+.menu-right a,
+.menu-right a:visited { 
+                             text-transform: normal;
+                             text-decoration: none;
+                             color: #333333;
+                             font-weight: bold;
+                             }
+
+.menu-right a:hover,
+.menu-right a:visited:hover  { 
+                              color: #333333;
+                              text-decoration: underline;
+/* Developed by Anunzio International */
+                              }
+
+.menu-right ul ul { 
+                   margin-left: 15px;
+                   padding-top: 10px;
+                   padding-bottom: 15px;
+                   }
+
+.menu-right ul ul li { 
+                      list-style-image: url("images/icon.jpg");
+			padding: 1px 0px 1px 0px;
+			margin-left: 15px;
+                      }
+
+
+#ad250 {
+     text-align: center;
+          }
+
+/* End of right sidebar */
+
+
+
+
+
+input#s {
+          width: 163px;
+          background: #ffffff;
+          border: 1px solid #a3c159;
+          color: #333333;
+}
+
+#rap { 
+       width: 900px;
+       margin: 0 auto;
+       margin-top: 20px;
+       background: url("images/main.jpg") repeat-y;
+       text-align: left;
+       border-top: 6px solid #d1e4eb;
+       border-left: 6px solid #d1e4eb;
+       border-right: 6px solid #d1e4eb;
+       }
+
+#searchbutton { 
+                margin-top: 2px;
+                }
+
+.submit_button {
+   float: left;
+   padding:0; margin:0;
+/* Developed by Anunzio International */
+   border:0;
+   height:20px;
+   width:115px;
+   background:url(images/submit.jpg) no-repeat;
+}
